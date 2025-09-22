@@ -1,0 +1,50 @@
+*{
+  background-color: azure;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h3{
+  color: purple;
+}
+
+#login{
+  background-color: red;
+  color: white;
+}
+
+.follow{
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+span button{
+  background-color: yellow ;
+  color: black;
+  
+}
+
+p+h3{
+  text-decoration: underline;
+  letter-spacing: 3px;
+}
+
+span > button{
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+input[type="text"]{
+  color: rgb(0, 0, 0);
+  background-color: rebeccapurple;
+}
+
+button:hover{
+  background-color: blue;
+  color: white;
+  font-size: 50px;
+  border-radius: 20px;
+}
+
+h1::first-letter{
+  color: red;
+}

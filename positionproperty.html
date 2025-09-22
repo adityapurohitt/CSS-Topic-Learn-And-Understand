@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Position property</title>
+  <style>
+   .static{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: yellow;
+    position: static;
+   }
+   .relative{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(255, 0, 0);
+    top: 100px;
+    left: 100px;
+   }
+   .abso{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+    position: absolute;
+    background-color: rgb(251, 0, 255);
+   }
+   .fixed{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(13, 0, 255);
+    top: 100px;
+    left: 200px;
+    position: fixed;
+   }
+  </style>
+</head>
+<body>
+  
+
+<h1>Property</h1>
+
+<section>
+  <h2>Static</h2>
+  <div class="static"></div>
+</section>
+
+
+<section>
+  <h2>Relative</h2>
+  <div class="relative"></div>
+</section>
+
+
+<section>
+  <h2>Absolute</h2>
+  <div class="abso"></div>
+</section>
+
+
+<section>
+  <h2>Fixed</h2>
+  <div class="fixed"></div>
+</section>
+
+</body>
+</html>
